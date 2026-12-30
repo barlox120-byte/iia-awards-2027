@@ -1,0 +1,349 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: "#top"
+          - img "IBIOLA-INTER AWARDS" [ref=e8]
+        - navigation "Navigation principale" [ref=e9]:
+          - link "Accueil" [ref=e10] [cursor=pointer]:
+            - /url: "#top"
+          - link "Le IIA" [ref=e11] [cursor=pointer]:
+            - /url: "#iia"
+          - link "Calendrier" [ref=e12] [cursor=pointer]:
+            - /url: "#ceremonie"
+          - link "Catégories" [ref=e13] [cursor=pointer]:
+            - /url: "#categories"
+          - link "Partenaires" [ref=e14] [cursor=pointer]:
+            - /url: "#partenaires"
+        - button "Candidater" [ref=e16] [cursor=pointer]
+    - generic [ref=e19]:
+      - paragraph [ref=e20]:
+        - generic [ref=e23]: 1re édition · Cotonou 2027
+      - heading "Ibiola-Inter Awards 2027" [level=1] [ref=e24]:
+        - text: Ibiola-Inter
+        - generic [ref=e25]: Awards 2027
+      - paragraph [ref=e26]: « Célébrer les talents, honorer les impacts, bâtir l’avenir. »
+      - generic [ref=e27]:
+        - generic [ref=e28]: Cotonou, Bénin
+        - generic [aria-hidden] [ref=e33]: ·
+        - generic [ref=e34]: 26 juin 2027
+        - generic [aria-hidden] [ref=e38]: ·
+        - generic [ref=e39]: 5 pays participants
+      - generic [ref=e40]:
+        - button "Déposer une candidature" [ref=e41] [cursor=pointer]
+        - link "Voir le calendrier officiel" [ref=e45] [cursor=pointer]:
+          - /url: "#ceremonie"
+    - region "Compte à rebours jusqu'au 26 juin 2027" [ref=e46]:
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - paragraph [ref=e49]: Ne manquez pas le grand rendez-vous 2027
+          - paragraph [ref=e50]: Clôture des candidatures le 31 mars 2027 · Vote public en mai 2027
+        - timer "178 jours, 5 heures, 8 minutes, 25 secondes restantes" [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e53]: "178"
+            - generic [ref=e54]: Jours
+          - generic [ref=e55]:
+            - generic [ref=e56]: "05"
+            - generic [ref=e57]: Heures
+          - generic [ref=e58]:
+            - generic [ref=e59]: "08"
+            - generic [ref=e60]: Minutes
+          - generic [ref=e61]:
+            - generic [ref=e62]: "25"
+            - generic [ref=e63]: Secondes
+  - main [ref=e64]:
+    - region "À propos des IBIOLA-INTER AWARDS" [ref=e65]:
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - img "Talent distingué des IBIOLA-INTER AWARDS" [ref=e70]
+            - img "Trophée officiel doré des IBIOLA-INTER AWARDS" [ref=e72]
+            - img "Cérémonie de gala à Cotonou" [ref=e74]
+            - img "Portrait de lauréat potentiel" [ref=e76]
+          - generic:
+            - generic: "2027"
+            - generic: 1re édition
+        - generic [ref=e77]:
+          - paragraph [ref=e78]:
+            - generic [ref=e81]: À propos du IIA
+          - heading "Une grande scène pour l’excellence africaine" [level=2] [ref=e82]
+          - paragraph [ref=e83]: Organisée par IBILOLA-INTER à Cotonou le 26 juin 2027, la première édition des IBIOLA-INTER AWARDS réunit les bâtisseurs, créateurs et leaders qui transforment durablement l’Afrique de l’Ouest et Centrale.
+          - generic [ref=e84]:
+            - generic [ref=e92]:
+              - heading "5 pays représentés" [level=3] [ref=e93]
+              - paragraph [ref=e94]: Bénin, Sénégal, Côte d’Ivoire, Cameroun, Burkina Faso
+            - generic [ref=e103]:
+              - heading "13 catégories compétitives" [level=3] [ref=e104]
+              - paragraph [ref=e105]: Sélection rigoureuse ouverte aux talents africains
+            - generic [ref=e111]:
+              - heading "15 distinctions honorifiques" [level=3] [ref=e112]
+              - paragraph [ref=e113]: Hommages solennels aux parcours d’impact
+            - generic [ref=e121]:
+              - heading "1 million de portée visée" [level=3] [ref=e122]
+              - paragraph [ref=e123]: Rayonnement médiatique et numérique régional
+          - link "Découvrir le calendrier" [ref=e125] [cursor=pointer]:
+            - /url: "#ceremonie"
+    - region "Calendrier officiel 2027" [ref=e129]:
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - paragraph [ref=e133]:
+              - generic [ref=e136]: Programme officiel
+            - heading "Calendrier des grandes étapes" [level=2] [ref=e137]
+          - tablist "Phases du calendrier" [ref=e138]:
+            - tab "Phase 1 Janv. – Mars 2027" [selected] [ref=e139] [cursor=pointer]:
+              - generic [ref=e140]: Phase 1
+              - generic [ref=e141]: Janv. – Mars 2027
+            - tab "Phase 2 Avril – Mai 2027" [ref=e142] [cursor=pointer]:
+              - generic [ref=e143]: Phase 2
+              - generic [ref=e144]: Avril – Mai 2027
+            - tab "Phase 3 26 juin 2027" [ref=e145] [cursor=pointer]:
+              - generic [ref=e146]: Phase 3
+              - generic [ref=e147]: 26 juin 2027
+        - tabpanel "Phase 1 — Janv. – Mars 2027" [ref=e148]:
+          - article [ref=e149]:
+            - img "Lancement & maquettes validées" [ref=e151]
+            - generic [ref=e152]:
+              - generic [ref=e153]:
+                - heading "Lancement & maquettes validées" [level=3] [ref=e154]
+                - paragraph [ref=e155]: Validation de l’identité officielle et préparation du dispositif panafricain sur les 5 pays.
+              - generic [ref=e156]: 15 – 22 janvier 2027
+            - button "En savoir plus sur Lancement & maquettes validées" [ref=e160] [cursor=pointer]
+          - article [ref=e163]:
+            - img "Ouverture des candidatures en ligne" [ref=e165]
+            - generic [ref=e166]:
+              - generic [ref=e167]:
+                - heading "Ouverture des candidatures en ligne" [level=3] [ref=e168]
+                - paragraph [ref=e169]: Dépôt gratuit des dossiers en ligne avec sauvegarde brouillon et pièces jointes sécurisées.
+              - generic [ref=e170]: 8 février 2027
+            - button "En savoir plus sur Ouverture des candidatures en ligne" [ref=e174] [cursor=pointer]
+          - article [ref=e177]:
+            - img "Contrôle de recevabilité" [ref=e179]
+            - generic [ref=e180]:
+              - generic [ref=e181]:
+                - heading "Contrôle de recevabilité" [level=3] [ref=e182]
+                - paragraph [ref=e183]: Vérification des dossiers par le secrétariat et contrôle d’âge Jeune Talent (18 à 35 ans).
+              - generic [ref=e184]: Février – Mars 2027
+            - button "En savoir plus sur Contrôle de recevabilité" [ref=e188] [cursor=pointer]
+          - article [ref=e191]:
+            - img "Clôture officielle des candidatures" [ref=e193]
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - heading "Clôture officielle des candidatures" [level=3] [ref=e196]
+                - paragraph [ref=e197]: Fermeture automatique du portail et transmission des dossiers attribués aux membres du jury.
+              - generic [ref=e198]: 31 mars 2027
+            - button "En savoir plus sur Clôture officielle des candidatures" [ref=e202] [cursor=pointer]
+    - region "Catégories et domaines d'excellence" [ref=e205]:
+      - generic [ref=e206]:
+        - generic [ref=e207]:
+          - paragraph [ref=e208]:
+            - generic [ref=e211]: 13 catégories compétitives · 15 distinctions
+          - heading "Domaines d’excellence à l’honneur" [level=2] [ref=e214]
+          - paragraph [ref=e215]: Un palmarès équilibré évalué sur 100 points par un jury indépendant, complété par le vote public transparent à hauteur de 30 %.
+        - generic [ref=e216]:
+          - generic [ref=e217]:
+            - img "Leadership" [ref=e220]
+            - heading "Leadership" [level=3] [ref=e224]
+            - paragraph [ref=e225]: Vision & gouvernance
+          - generic [ref=e226]:
+            - img "Entrepreneuriat" [ref=e229]
+            - heading "Entrepreneuriat" [level=3] [ref=e233]
+            - paragraph [ref=e234]: Croissance & emploi
+          - generic [ref=e235]:
+            - img "Jeune Talent" [ref=e238]
+            - heading "Jeune Talent" [level=3] [ref=e242]
+            - paragraph [ref=e243]: 18 à 35 ans
+          - generic [ref=e244]:
+            - img "Innovation" [ref=e247]
+            - heading "Innovation" [level=3] [ref=e251]
+            - paragraph [ref=e252]: Tech & transformation
+          - generic [ref=e253]:
+            - img "Culture & Arts" [ref=e256]
+            - heading "Culture & Arts" [level=3] [ref=e260]
+            - paragraph [ref=e261]: Rayonnement créatif
+          - generic [ref=e262]:
+            - img "Impact Social" [ref=e265]
+            - heading "Impact Social" [level=3] [ref=e269]
+            - paragraph [ref=e270]: Actions communautaires
+          - generic [ref=e271]:
+            - img "Médias & Digital" [ref=e274]
+            - heading "Médias & Digital" [level=3] [ref=e278]
+            - paragraph [ref=e279]: Influence positive
+          - generic [ref=e280]:
+            - img "Distinctions" [ref=e283]
+            - heading "Distinctions" [level=3] [ref=e287]
+            - paragraph [ref=e288]: 15 prix honorifiques
+        - generic [ref=e289]:
+          - generic [ref=e290]:
+            - generic [ref=e291]:
+              - generic [ref=e292]: 30 pts
+              - generic [ref=e293]: Qualité des réalisations
+            - generic [ref=e294]:
+              - generic [ref=e295]: 25 pts
+              - generic [ref=e296]: Impact et portée
+            - generic [ref=e297]:
+              - generic [ref=e298]: 20 pts
+              - generic [ref=e299]: Innovation et originalité
+            - generic [ref=e300]:
+              - generic [ref=e301]: 15 pts
+              - generic [ref=e302]: Régularité et parcours
+            - generic [ref=e303]:
+              - generic [ref=e304]: 10 pts
+              - generic [ref=e305]: Éthique et qualité du dossier
+          - button "Soumettre un dossier" [ref=e307] [cursor=pointer]
+    - region "Participer et voter" [ref=e311]:
+      - generic [ref=e312]:
+        - generic [ref=e313]:
+          - generic [ref=e314]:
+            - paragraph [ref=e315]:
+              - generic [ref=e318]: Participation transparente
+            - heading "Candidatez ou votez pour vos talents" [level=2] [ref=e319]
+            - paragraph [ref=e320]: La candidature est entièrement gratuite jusqu’au 31 mars 2027. Le vote public s’ouvre en mai 2027 dans les cinq pays participants.
+          - generic [ref=e321]:
+            - generic [ref=e322]: Candidature
+            - paragraph [ref=e323]: Gratuit
+            - generic [ref=e324]: Clôture le 31 mars 2027
+            - button "Candidater" [ref=e325] [cursor=pointer]
+          - generic [ref=e329]:
+            - generic [ref=e330]: Vote public
+            - paragraph [ref=e331]: 100 FCFA
+            - generic [ref=e332]: Par vote · Mai 2027
+            - button "Soutenir un nominé" [ref=e333] [cursor=pointer]
+        - generic [ref=e337]:
+          - generic [ref=e338]:
+            - generic [ref=e339]: Dépôt de dossier en ligne & brouillon sauvegardé
+            - generic "Inclus dans la candidature" [ref=e341]
+            - img "Non concerné" [ref=e345]
+          - generic [ref=e346]:
+            - generic [ref=e347]: Contrôle d’âge dédié à la catégorie Jeune Talent (18–35 ans)
+            - generic "Inclus dans la candidature" [ref=e349]
+            - img "Non concerné" [ref=e353]
+          - generic [ref=e354]:
+            - generic [ref=e355]: Évaluation indépendante du jury (grille sur 100 pts · 70 %)
+            - generic "Inclus dans la candidature" [ref=e357]
+            - generic "Inclus dans le vote public" [ref=e361]
+          - generic [ref=e364]:
+            - generic [ref=e365]: Vote public ouvert sans création de compte (30 %)
+            - img "Non concerné" [ref=e367]
+            - generic "Inclus dans le vote public" [ref=e369]
+          - generic [ref=e372]:
+            - generic [ref=e373]: Paiement mobile money & carte (XOF et Cameroun XAF)
+            - img "Non concerné" [ref=e375]
+            - generic "Inclus dans le vote public" [ref=e377]
+          - generic [ref=e380]:
+            - generic [ref=e381]: Reçu officiel et suivi transparent de l’opération
+            - generic "Inclus dans la candidature" [ref=e383]
+            - generic "Inclus dans le vote public" [ref=e387]
+      - generic [ref=e391]:
+        - generic [ref=e392]: Ibiola-Inter Awards 2027
+        - generic [ref=e395]: Cotonou, Bénin
+        - generic [ref=e398]: 5 pays d’excellence
+        - generic [ref=e401]: 26 juin 2027
+    - region "Sponsors et partenaires" [ref=e402]:
+      - generic [ref=e403]:
+        - paragraph [ref=e404]:
+          - generic [ref=e407]: Sponsors & Partenaires
+        - heading "Nos espaces partenaires ouverts" [level=2] [ref=e410]
+        - paragraph [ref=e411]: Associez votre institution ou votre marque à une vitrine panafricaine visant un million de portée numérique cumulée.
+        - generic [ref=e412]:
+          - button "OR Sponsor Officiel Visibilité principale · Niveau Or" [ref=e413] [cursor=pointer]:
+            - generic [ref=e414]: OR
+            - generic [ref=e415]: Sponsor Officiel
+            - generic [ref=e416]: Visibilité principale · Niveau Or
+          - button "INST Partenaire Institutionnel Soutien culturel & public" [ref=e417] [cursor=pointer]:
+            - generic [ref=e418]: INST
+            - generic [ref=e419]: Partenaire Institutionnel
+            - generic [ref=e420]: Soutien culturel & public
+          - button "MÉD Partenaire Média Couverture & diffusion régionale" [ref=e421] [cursor=pointer]:
+            - generic [ref=e422]: MÉD
+            - generic [ref=e423]: Partenaire Média
+            - generic [ref=e424]: Couverture & diffusion régionale
+          - button "TECH Partenaire Technique Paiement mobile & billetterie" [ref=e425] [cursor=pointer]:
+            - generic [ref=e426]: TECH
+            - generic [ref=e427]: Partenaire Technique
+            - generic [ref=e428]: Paiement mobile & billetterie
+        - button "Demander le dossier partenaire" [ref=e430] [cursor=pointer]
+      - generic [ref=e434]:
+        - img "Trophée officiel doré sur socle bleu profond" [ref=e436]
+        - img "Soirée de gala et remise de distinction" [ref=e438]
+        - img "Prise de parole inspirante sur scène" [ref=e440]
+        - img "Lauréate et invités lors du gala" [ref=e442]
+    - region "Vision et transparence du palmarès" [ref=e443]:
+      - generic [ref=e445]:
+        - generic [ref=e446]:
+          - paragraph [ref=e447]: Excellence & équité
+          - img "Ambassadrice des IBIOLA-INTER AWARDS" [ref=e449]
+        - generic [ref=e450]:
+          - blockquote [ref=e454]: "« Célébrer les talents, honorer les impacts et bâtir l’avenir ensemble. Chaque lauréat est distingué par une formule transparente : 70 % jury indépendant et 30 % vote du public. »"
+          - generic [ref=e456]:
+            - paragraph [ref=e457]: IBIOLA-INTER · Comité d’organisation
+            - paragraph [ref=e458]: Cotonou, Bénin · 1re édition officielle 2027
+    - region "Chiffres clés de la 1re édition" [ref=e470]:
+      - generic [ref=e471]:
+        - generic [ref=e472]:
+          - generic [ref=e473]: "5"
+          - generic [ref=e474]: Pays représentés
+        - generic [ref=e475]:
+          - generic [ref=e476]: "13"
+          - generic [ref=e477]: Catégories compétitives
+        - generic [ref=e478]:
+          - generic [ref=e479]: "15"
+          - generic [ref=e480]: Distinctions honorifiques
+        - generic [ref=e481]:
+          - generic [ref=e482]: 200+
+          - generic [ref=e483]: Dossiers visés
+  - contentinfo "Pied de page et contact" [ref=e484]:
+    - generic [ref=e486]:
+      - generic [ref=e487]:
+        - paragraph [ref=e488]:
+          - generic [ref=e491]: Lettre d’information
+        - heading "Restez informé de l’édition 2027" [level=2] [ref=e492]
+      - generic [ref=e495]:
+        - generic [ref=e496]: Votre adresse e-mail
+        - textbox "Votre adresse e-mail" [ref=e498]:
+          - /placeholder: votre@email.com
+        - button "S’inscrire" [ref=e499] [cursor=pointer]
+    - generic [ref=e503]:
+      - generic [ref=e504]:
+        - generic [ref=e505]:
+          - link [ref=e506] [cursor=pointer]:
+            - /url: "#top"
+            - img "IBIOLA-INTER AWARDS" [ref=e507]
+          - paragraph [ref=e508]: 1re édition des IBIOLA-INTER AWARDS (IIA), le 26 juin 2027 à Cotonou, Bénin. Une cérémonie panafricaine dédiée à l’excellence et à l’impact durable.
+          - paragraph [ref=e509]: Bénin · Sénégal · Côte d’Ivoire · Cameroun · Burkina Faso
+        - generic [ref=e510]:
+          - heading "Navigation" [level=3] [ref=e511]
+          - list [ref=e512]:
+            - listitem [ref=e513]:
+              - link "Accueil" [ref=e514] [cursor=pointer]:
+                - /url: "#top"
+            - listitem [ref=e515]:
+              - link "Le IIA" [ref=e516] [cursor=pointer]:
+                - /url: "#iia"
+            - listitem [ref=e517]:
+              - link "Calendrier" [ref=e518] [cursor=pointer]:
+                - /url: "#ceremonie"
+            - listitem [ref=e519]:
+              - link "Catégories" [ref=e520] [cursor=pointer]:
+                - /url: "#categories"
+            - listitem [ref=e521]:
+              - link "Partenaires" [ref=e522] [cursor=pointer]:
+                - /url: "#partenaires"
+            - listitem [ref=e523]:
+              - button "Devenir partenaire" [ref=e524] [cursor=pointer]
+        - generic [ref=e525]:
+          - heading "Contact officiel" [level=3] [ref=e526]
+          - list [ref=e527]:
+            - listitem [ref=e528]:
+              - generic [ref=e532]: Cotonou, République du Bénin · 26 juin 2027 (18h00 WAT)
+            - listitem [ref=e533]:
+              - link "+229 65 60 96 17 (WhatsApp)" [ref=e536] [cursor=pointer]:
+                - /url: https://wa.me/22965609617
+          - button "Nous contacter" [ref=e537] [cursor=pointer]
+      - generic [ref=e541]:
+        - generic [ref=e542]: © 2027 IBIOLA-INTER AWARDS · Tous droits réservés.
+        - generic [ref=e543]:
+          - generic [ref=e544]: Cotonou, Bénin
+          - generic [aria-hidden] [ref=e545]: ·
+          - generic [ref=e546]: Règlement & APDP
